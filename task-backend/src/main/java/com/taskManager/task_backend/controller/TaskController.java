@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController //Indique que c'est une API REST (elle renverra du JSON, pas des pages HTML)
 @RequestMapping("/api/tasks")
-@CrossOrigin("http://localhost:5173")//pour autoriser le frontend a envoyer des requetes
+@CrossOrigin(origins = "*")//pour autoriser le frontend a envoyer des requetes
 public class TaskController {
 
     @Autowired
